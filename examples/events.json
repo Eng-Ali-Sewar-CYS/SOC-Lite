@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-12-25T00:10:00Z",
+    "severity": "high",
+    "source": "ssh-demo",
+    "category": "Authentication",
+    "message": "Repeated failed login attempts"
+  },
+  {
+    "timestamp": "2026-12-25T00:11:00Z",
+    "severity": "medium",
+    "source": "web-demo",
+    "category": "Web activity",
+    "message": "Repeated HTTP errors"
+  },
+  {
+    "timestamp": "2026-12-25T00:12:00Z",
+    "severity": "low",
+    "source": "file-demo",
+    "category": "Integrity",
+    "message": "A monitored file changed"
+  },
+  {
+    "timestamp": "2026-12-25T00:13:00Z",
+    "severity": "info",
+    "source": "system-demo",
+    "category": "System",
+    "message": "Routine service check"
+  }
+]
